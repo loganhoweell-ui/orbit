@@ -1,4 +1,4 @@
-package com.platetrack.app;
+package com.orbit.app;
 
 import com.getcapacitor.BridgeActivity;
 

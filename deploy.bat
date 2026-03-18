@@ -14,7 +14,8 @@ if %errorlevel% neq 0 exit /b %errorlevel%
 cd ..
 
 echo Installing on Pixel...
-adb -s 1C171FDF6002K6 install -r android\app\build\outputs\apk\debug\app-debug.apk
+set ADB=%LOCALAPPDATA%\Android\Sdk\platform-tools\adb.exe
+"%ADB%" install -r android\app\build\outputs\apk\debug\app-debug.apk
 if %errorlevel% neq 0 exit /b %errorlevel%
 
-echo Done! App installed on Pixel 6.
+echo Done! App installed on Pixel.
